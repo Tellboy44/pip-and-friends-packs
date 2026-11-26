@@ -149,7 +149,7 @@
             "engine": "cleos-oasis-shapes",
             "blurb": "Walk with Cleo the desert fox through a Nile oasis of palms and gardens and find shapes and sizes.",
             "scene": "scenes/main.tscn",
-            "release_date": "2028-03-22",
+            "release_date": "2027-06-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-android-v1.pck",
