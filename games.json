@@ -1,7 +1,118 @@
 {
     "schema": 1,
-    "note": "Pip and Friends Playground Games add-on packs (hub 1.0.13 and later). Assets and data only; each pack names a built-in style and engine. Put this file at https://tellboy44.github.io/pip-and-friends-packs/games.json",
+    "note": "Pip and Friends Playground Games add-on packs. Assets and data only; game code ships in the store builds. Put this file at https://tellboy44.github.io/pip-and-friends-packs/games.json",
     "packs": [
+        {
+            "id": "nutty",
+            "name": "Nutty Beats",
+            "version": 1,
+            "min_hub": "1.0.14",
+            "style": "find-and-tap",
+            "engine": "nutty",
+            "blurb": "Tula the squirrel finds nuts and berries.",
+            "scene": "scenes/main.tscn",
+            "release_date": "2026-01-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-android-v1.pck",
+                    "size": 32582656,
+                    "sha256": "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-windows-v1.pck",
+                    "size": 32582656,
+                    "sha256": "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
+                }
+            }
+        },
+        {
+            "id": "bug",
+            "name": "Bug Hunt",
+            "version": 1,
+            "min_hub": "1.0.14",
+            "style": "find-and-tap",
+            "engine": "bug",
+            "blurb": "Lirrin the lizard looks kindly for bugs.",
+            "scene": "scenes/main.tscn",
+            "release_date": "2026-01-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-android-v1.pck",
+                    "size": 14516012,
+                    "sha256": "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-windows-v1.pck",
+                    "size": 14516012,
+                    "sha256": "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
+                }
+            }
+        },
+        {
+            "id": "mallow",
+            "name": "Mallow's Flower Satchel",
+            "version": 1,
+            "min_hub": "1.0.14",
+            "style": "find-and-tap",
+            "engine": "mallow",
+            "blurb": "Mallow the hamster gathers seeds and petals.",
+            "scene": "scenes/main.tscn",
+            "release_date": "2026-01-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-android-v1.pck",
+                    "size": 11007228,
+                    "sha256": "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-windows-v1.pck",
+                    "size": 11007228,
+                    "sha256": "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
+                }
+            }
+        },
+        {
+            "id": "willy",
+            "name": "Willy's Waddle Letters",
+            "version": 1,
+            "min_hub": "1.0.14",
+            "style": "letter-walk",
+            "engine": "willy",
+            "blurb": "Willy the penguin waddles through the snow and finds his letters.",
+            "scene": "scenes/main.tscn",
+            "release_date": "2026-01-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-android-v1.pck",
+                    "size": 12077056,
+                    "sha256": "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-windows-v1.pck",
+                    "size": 12077056,
+                    "sha256": "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
+                }
+            }
+        },
+        {
+            "id": "shared-voices",
+            "name": "Other languages",
+            "version": 1,
+            "min_hub": "1.0.14",
+            "release_date": "2026-01-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-android-v1.pck",
+                    "size": 138354724,
+                    "sha256": "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-windows-v1.pck",
+                    "size": 138354724,
+                    "sha256": "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
+                }
+            }
+        },
         {
             "id": "willy2",
             "name": "Willy's Waddle Letters 2: Frosty Forest",
@@ -118,29 +229,6 @@
             }
         },
         {
-            "id": "marli",
-            "name": "Marli's Sunny Bush",
-            "version": 1,
-            "min_hub": "1.0.13",
-            "style": "counting-walk",
-            "engine": "marli",
-            "blurb": "Walk with Marli the koala through the sunny bush and count gum leaves, gumnuts and wattle.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-05-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-android-v1.pck",
-                    "size": 307888656,
-                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-windows-v1.pck",
-                    "size": 307888656,
-                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
-                }
-            }
-        },
-        {
             "id": "cleos-oasis-shapes",
             "name": "Cleo's Oasis Shapes",
             "version": 1,
@@ -149,7 +237,7 @@
             "engine": "cleos-oasis-shapes",
             "blurb": "Walk with Cleo the desert fox through a Nile oasis of palms and gardens and find shapes and sizes.",
             "scene": "scenes/main.tscn",
-            "release_date": "2027-06-22",
+            "release_date": "2027-05-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-android-v1.pck",
@@ -162,7 +250,30 @@
                     "sha256": "4479e930a36ab7546a6f6a875560cb58ae37fa03012cb636ffdce170ac43c596"
                 }
             }
+        },
+        {
+            "id": "marli",
+            "name": "Marli's Sunny Bush",
+            "version": 1,
+            "min_hub": "1.0.13",
+            "style": "counting-walk",
+            "engine": "marli",
+            "blurb": "Walk with Marli the koala through the sunny bush and count gum leaves, gumnuts and wattle.",
+            "scene": "scenes/main.tscn",
+            "release_date": "2027-06-22",
+            "files": {
+                "android": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-android-v1.pck",
+                    "size": 307888656,
+                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
+                },
+                "windows": {
+                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-windows-v1.pck",
+                    "size": 307888656,
+                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
+                }
+            }
         }
     ],
-    "updated": "2026-11-25 18:09"
+    "updated": "2026-11-29 11:56"
 }
