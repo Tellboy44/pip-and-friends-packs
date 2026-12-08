@@ -11,7 +11,7 @@
             "engine": "nutty",
             "blurb": "Tula the squirrel finds nuts and berries.",
             "scene": "scenes/main.tscn",
-            "release_date": "2026-01-22",
+            "release_date": "2026-11-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-android-v1.pck",
@@ -34,7 +34,7 @@
             "engine": "bug",
             "blurb": "Lirrin the lizard looks kindly for bugs.",
             "scene": "scenes/main.tscn",
-            "release_date": "2026-01-22",
+            "release_date": "2026-11-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-android-v1.pck",
@@ -57,7 +57,7 @@
             "engine": "mallow",
             "blurb": "Mallow the hamster gathers seeds and petals.",
             "scene": "scenes/main.tscn",
-            "release_date": "2026-01-22",
+            "release_date": "2026-11-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-android-v1.pck",
@@ -80,7 +80,7 @@
             "engine": "willy",
             "blurb": "Willy the penguin waddles through the snow and finds his letters.",
             "scene": "scenes/main.tscn",
-            "release_date": "2026-01-22",
+            "release_date": "2026-11-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-android-v1.pck",
@@ -99,7 +99,7 @@
             "name": "Other languages",
             "version": 1,
             "min_hub": "1.0.14",
-            "release_date": "2026-01-22",
+            "release_date": "2026-11-22",
             "files": {
                 "android": {
                     "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-android-v1.pck",
@@ -275,5 +275,5 @@
             }
         }
     ],
-    "updated": "2026-11-29 11:56"
+    "updated": "2026-12-08 04:00"
 }
