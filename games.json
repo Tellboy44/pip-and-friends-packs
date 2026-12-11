@@ -1,279 +1,325 @@
 {
-    "schema": 1,
-    "note": "Pip and Friends Playground Games add-on packs. Assets and data only; game code ships in the store builds. Put this file at https://tellboy44.github.io/pip-and-friends-packs/games.json",
-    "packs": [
-        {
-            "id": "nutty",
-            "name": "Nutty Beats",
-            "version": 1,
-            "min_hub": "1.0.14",
-            "style": "find-and-tap",
-            "engine": "nutty",
-            "blurb": "Tula the squirrel finds nuts and berries.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2026-11-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-android-v1.pck",
-                    "size": 32582656,
-                    "sha256": "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-windows-v1.pck",
-                    "size": 32582656,
-                    "sha256": "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
-                }
-            }
-        },
-        {
-            "id": "bug",
-            "name": "Bug Hunt",
-            "version": 1,
-            "min_hub": "1.0.14",
-            "style": "find-and-tap",
-            "engine": "bug",
-            "blurb": "Lirrin the lizard looks kindly for bugs.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2026-11-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-android-v1.pck",
-                    "size": 14516012,
-                    "sha256": "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-windows-v1.pck",
-                    "size": 14516012,
-                    "sha256": "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
-                }
-            }
-        },
-        {
-            "id": "mallow",
-            "name": "Mallow's Flower Satchel",
-            "version": 1,
-            "min_hub": "1.0.14",
-            "style": "find-and-tap",
-            "engine": "mallow",
-            "blurb": "Mallow the hamster gathers seeds and petals.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2026-11-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-android-v1.pck",
-                    "size": 11007228,
-                    "sha256": "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-windows-v1.pck",
-                    "size": 11007228,
-                    "sha256": "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
-                }
-            }
-        },
-        {
-            "id": "willy",
-            "name": "Willy's Waddle Letters",
-            "version": 1,
-            "min_hub": "1.0.14",
-            "style": "letter-walk",
-            "engine": "willy",
-            "blurb": "Willy the penguin waddles through the snow and finds his letters.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2026-11-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-android-v1.pck",
-                    "size": 12077056,
-                    "sha256": "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-windows-v1.pck",
-                    "size": 12077056,
-                    "sha256": "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
-                }
-            }
-        },
-        {
-            "id": "shared-voices",
-            "name": "Other languages",
-            "version": 1,
-            "min_hub": "1.0.14",
-            "release_date": "2026-11-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-android-v1.pck",
-                    "size": 138354724,
-                    "sha256": "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-windows-v1.pck",
-                    "size": 138354724,
-                    "sha256": "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
-                }
-            }
-        },
-        {
-            "id": "willy2",
-            "name": "Willy's Waddle Letters 2: Frosty Forest",
-            "version": 2,
-            "min_hub": "1.0.13",
-            "style": "letter-walk",
-            "engine": "willy2",
-            "blurb": "Willy waddles on and finds the letters H to N.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2026-12-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy2-v2/willy2-android-v2.pck",
-                    "size": 25095684,
-                    "sha256": "f599d976f1b2715aaf7d35a01322b4345d38d7608987d5d8c45cf8a0b349f9c4"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy2-v2/willy2-windows-v2.pck",
-                    "size": 25095684,
-                    "sha256": "f599d976f1b2715aaf7d35a01322b4345d38d7608987d5d8c45cf8a0b349f9c4"
-                }
-            }
-        },
-        {
-            "id": "willy3",
-            "name": "Willy's Waddle Letters 3: Icy Islands",
-            "version": 2,
-            "min_hub": "1.0.13",
-            "style": "letter-walk",
-            "engine": "willy3",
-            "blurb": "Willy hops on and finds the letters O to T.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-01-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy3-v2/willy3-android-v2.pck",
-                    "size": 63141548,
-                    "sha256": "78dee7f9b9d19aa50b7f50ddbc7b368324b5b2a5cd6b59a6d1ce72058ce3636e"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy3-v2/willy3-windows-v2.pck",
-                    "size": 63141548,
-                    "sha256": "78dee7f9b9d19aa50b7f50ddbc7b368324b5b2a5cd6b59a6d1ce72058ce3636e"
-                }
-            }
-        },
-        {
-            "id": "willy4",
-            "name": "Boppa's Waddle Letters 4: Last Letters Trail",
-            "version": 2,
-            "min_hub": "1.0.13",
-            "style": "letter-walk",
-            "engine": "willy4",
-            "blurb": "Boppa the baby polar bear finds the last letters, U to Z.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-02-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy4-v2/willy4-android-v2.pck",
-                    "size": 122197420,
-                    "sha256": "5685d0bc8980468eafdf0cd2ec7deeb35593c8a68e7e58a537c018f07c27c3b7"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy4-v2/willy4-windows-v2.pck",
-                    "size": 122197420,
-                    "sha256": "5685d0bc8980468eafdf0cd2ec7deeb35593c8a68e7e58a537c018f07c27c3b7"
-                }
-            }
-        },
-        {
-            "id": "willy5",
-            "name": "Boppa's Waddle Letters 5: All Together ABC",
-            "version": 2,
-            "min_hub": "1.0.13",
-            "style": "letter-walk",
-            "engine": "willy5",
-            "blurb": "Boppa the baby polar bear finds the whole alphabet, A to Z.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-03-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy5-v2/willy5-android-v2.pck",
-                    "size": 129279496,
-                    "sha256": "d3b3a6bfbb1d0c71b0b0eb129a2a550cb346c00c58426903d17912713169181a"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy5-v2/willy5-windows-v2.pck",
-                    "size": 129279496,
-                    "sha256": "d3b3a6bfbb1d0c71b0b0eb129a2a550cb346c00c58426903d17912713169181a"
-                }
-            }
-        },
-        {
-            "id": "cleos-sunbeam-shapes",
-            "name": "Cleo's Sunbeam Shapes",
-            "version": 1,
-            "min_hub": "1.0.13",
-            "style": "shape-hunt",
-            "engine": "cleos-sunbeam-shapes",
-            "blurb": "Walk with Cleo the desert fox along a sunny path in Egypt and find shapes and sizes.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-04-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-sunbeam-shapes-v1/cleos-sunbeam-shapes-android-v1.pck",
-                    "size": 272897368,
-                    "sha256": "d01095b200ce7263eb1cf784ac24aeaddeea3e60bfc82a68580a2e5ebb2ea282"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-sunbeam-shapes-v1/cleos-sunbeam-shapes-windows-v1.pck",
-                    "size": 272897368,
-                    "sha256": "d01095b200ce7263eb1cf784ac24aeaddeea3e60bfc82a68580a2e5ebb2ea282"
-                }
-            }
-        },
-        {
-            "id": "cleos-oasis-shapes",
-            "name": "Cleo's Oasis Shapes",
-            "version": 1,
-            "min_hub": "1.0.13",
-            "style": "shape-hunt",
-            "engine": "cleos-oasis-shapes",
-            "blurb": "Walk with Cleo the desert fox through a Nile oasis of palms and gardens and find shapes and sizes.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-05-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-android-v1.pck",
-                    "size": 342969016,
-                    "sha256": "4479e930a36ab7546a6f6a875560cb58ae37fa03012cb636ffdce170ac43c596"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-windows-v1.pck",
-                    "size": 342969016,
-                    "sha256": "4479e930a36ab7546a6f6a875560cb58ae37fa03012cb636ffdce170ac43c596"
-                }
-            }
-        },
-        {
-            "id": "marli",
-            "name": "Marli's Sunny Bush",
-            "version": 1,
-            "min_hub": "1.0.13",
-            "style": "counting-walk",
-            "engine": "marli",
-            "blurb": "Walk with Marli the koala through the sunny bush and count gum leaves, gumnuts and wattle.",
-            "scene": "scenes/main.tscn",
-            "release_date": "2027-06-22",
-            "files": {
-                "android": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-android-v1.pck",
-                    "size": 307888656,
-                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
-                },
-                "windows": {
-                    "url": "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-windows-v1.pck",
-                    "size": 307888656,
-                    "sha256": "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
-                }
-            }
-        }
-    ],
-    "updated": "2026-12-08 04:00"
+    "schema":  1,
+    "note":  "Pip and Friends Playground Games add-on packs. Assets and data only; game code ships in the store builds. Put this file at https://tellboy44.github.io/pip-and-friends-packs/games.json",
+    "packs":  [
+                  {
+                      "id":  "nutty",
+                      "name":  "Nutty Beats",
+                      "version":  1,
+                      "min_hub":  "1.0.14",
+                      "style":  "find-and-tap",
+                      "engine":  "nutty",
+                      "blurb":  "Tula the squirrel finds nuts and berries.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2026-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-android-v1.pck",
+                                                    "size":  32582656,
+                                                    "sha256":  "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nutty-v1/nutty-windows-v1.pck",
+                                                    "size":  32582656,
+                                                    "sha256":  "4be60b51a593753f4c3c918ad8182a39b195a16285d3cc6bd0c6c73ba132871a"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "bug",
+                      "name":  "Bug Hunt",
+                      "version":  1,
+                      "min_hub":  "1.0.14",
+                      "style":  "find-and-tap",
+                      "engine":  "bug",
+                      "blurb":  "Lirrin the lizard looks kindly for bugs.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2026-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-android-v1.pck",
+                                                    "size":  14516012,
+                                                    "sha256":  "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/bug-v1/bug-windows-v1.pck",
+                                                    "size":  14516012,
+                                                    "sha256":  "22393bf424c87ed5794132fa927e1dd9e57106eda3da63a99cf1367894ab4b96"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "mallow",
+                      "name":  "Mallow\u0027s Flower Satchel",
+                      "version":  1,
+                      "min_hub":  "1.0.14",
+                      "style":  "find-and-tap",
+                      "engine":  "mallow",
+                      "blurb":  "Mallow the hamster gathers seeds and petals.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2026-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-android-v1.pck",
+                                                    "size":  11007228,
+                                                    "sha256":  "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/mallow-v1/mallow-windows-v1.pck",
+                                                    "size":  11007228,
+                                                    "sha256":  "5d51b438a63c72267fcbb45799ad97822c4aa773cab5538301da8f46a9b490e9"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willy",
+                      "name":  "Willy\u0027s Waddle Letters",
+                      "version":  1,
+                      "min_hub":  "1.0.14",
+                      "style":  "letter-walk",
+                      "engine":  "willy",
+                      "blurb":  "Willy the penguin waddles through the snow and finds his letters.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2026-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-android-v1.pck",
+                                                    "size":  12077056,
+                                                    "sha256":  "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy-v1/willy-windows-v1.pck",
+                                                    "size":  12077056,
+                                                    "sha256":  "2d85b7c80cb8338b3aac160f2551781e9dc821fa1f244956129b548cafbd88fa"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "shared-voices",
+                      "name":  "Other languages",
+                      "version":  1,
+                      "min_hub":  "1.0.14",
+                      "release_date":  "2026-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-android-v1.pck",
+                                                    "size":  138354724,
+                                                    "sha256":  "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/shared-voices-v1/shared-voices-windows-v1.pck",
+                                                    "size":  138354724,
+                                                    "sha256":  "90ff11a1f4c2cb646fa53ecf1ffd9250d5d9679f9f3947539fb8ed90eb41ef89"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willy2",
+                      "name":  "Willy\u0027s Waddle Letters 2: Frosty Forest",
+                      "version":  2,
+                      "min_hub":  "1.0.13",
+                      "style":  "letter-walk",
+                      "engine":  "willy2",
+                      "blurb":  "Willy waddles on and finds the letters H to N.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2026-12-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy2-v2/willy2-android-v2.pck",
+                                                    "size":  25095684,
+                                                    "sha256":  "f599d976f1b2715aaf7d35a01322b4345d38d7608987d5d8c45cf8a0b349f9c4"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy2-v2/willy2-windows-v2.pck",
+                                                    "size":  25095684,
+                                                    "sha256":  "f599d976f1b2715aaf7d35a01322b4345d38d7608987d5d8c45cf8a0b349f9c4"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willy3",
+                      "name":  "Willy\u0027s Waddle Letters 3: Icy Islands",
+                      "version":  2,
+                      "min_hub":  "1.0.13",
+                      "style":  "letter-walk",
+                      "engine":  "willy3",
+                      "blurb":  "Willy hops on and finds the letters O to T.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-01-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy3-v2/willy3-android-v2.pck",
+                                                    "size":  63141548,
+                                                    "sha256":  "78dee7f9b9d19aa50b7f50ddbc7b368324b5b2a5cd6b59a6d1ce72058ce3636e"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy3-v2/willy3-windows-v2.pck",
+                                                    "size":  63141548,
+                                                    "sha256":  "78dee7f9b9d19aa50b7f50ddbc7b368324b5b2a5cd6b59a6d1ce72058ce3636e"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willy4",
+                      "name":  "Boppa\u0027s Waddle Letters 4: Last Letters Trail",
+                      "version":  2,
+                      "min_hub":  "1.0.13",
+                      "style":  "letter-walk",
+                      "engine":  "willy4",
+                      "blurb":  "Boppa the baby polar bear finds the last letters, U to Z.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-02-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy4-v2/willy4-android-v2.pck",
+                                                    "size":  122197420,
+                                                    "sha256":  "5685d0bc8980468eafdf0cd2ec7deeb35593c8a68e7e58a537c018f07c27c3b7"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy4-v2/willy4-windows-v2.pck",
+                                                    "size":  122197420,
+                                                    "sha256":  "5685d0bc8980468eafdf0cd2ec7deeb35593c8a68e7e58a537c018f07c27c3b7"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willy5",
+                      "name":  "Boppa\u0027s Waddle Letters 5: All Together ABC",
+                      "version":  2,
+                      "min_hub":  "1.0.13",
+                      "style":  "letter-walk",
+                      "engine":  "willy5",
+                      "blurb":  "Boppa the baby polar bear finds the whole alphabet, A to Z.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-03-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy5-v2/willy5-android-v2.pck",
+                                                    "size":  129279496,
+                                                    "sha256":  "d3b3a6bfbb1d0c71b0b0eb129a2a550cb346c00c58426903d17912713169181a"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willy5-v2/willy5-windows-v2.pck",
+                                                    "size":  129279496,
+                                                    "sha256":  "d3b3a6bfbb1d0c71b0b0eb129a2a550cb346c00c58426903d17912713169181a"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "cleos-sunbeam-shapes",
+                      "name":  "Cleo\u0027s Sunbeam Shapes",
+                      "version":  1,
+                      "min_hub":  "1.0.13",
+                      "style":  "shape-hunt",
+                      "engine":  "cleos-sunbeam-shapes",
+                      "blurb":  "Walk with Cleo the desert fox along a sunny path in Egypt and find shapes and sizes.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-04-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-sunbeam-shapes-v1/cleos-sunbeam-shapes-android-v1.pck",
+                                                    "size":  272897368,
+                                                    "sha256":  "d01095b200ce7263eb1cf784ac24aeaddeea3e60bfc82a68580a2e5ebb2ea282"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-sunbeam-shapes-v1/cleos-sunbeam-shapes-windows-v1.pck",
+                                                    "size":  272897368,
+                                                    "sha256":  "d01095b200ce7263eb1cf784ac24aeaddeea3e60bfc82a68580a2e5ebb2ea282"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "cleos-oasis-shapes",
+                      "name":  "Cleo\u0027s Oasis Shapes",
+                      "version":  1,
+                      "min_hub":  "1.0.13",
+                      "style":  "shape-hunt",
+                      "engine":  "cleos-oasis-shapes",
+                      "blurb":  "Walk with Cleo the desert fox through a Nile oasis of palms and gardens and find shapes and sizes.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-05-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-android-v1.pck",
+                                                    "size":  342969016,
+                                                    "sha256":  "4479e930a36ab7546a6f6a875560cb58ae37fa03012cb636ffdce170ac43c596"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/cleos-oasis-shapes-v1/cleos-oasis-shapes-windows-v1.pck",
+                                                    "size":  342969016,
+                                                    "sha256":  "4479e930a36ab7546a6f6a875560cb58ae37fa03012cb636ffdce170ac43c596"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "marli",
+                      "name":  "Marli\u0027s Sunny Bush",
+                      "version":  1,
+                      "min_hub":  "1.0.13",
+                      "style":  "counting-walk",
+                      "engine":  "marli",
+                      "blurb":  "Walk with Marli the koala through the sunny bush and count gum leaves, gumnuts and wattle.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-06-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-android-v1.pck",
+                                                    "size":  307888656,
+                                                    "sha256":  "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/marli-v1/marli-windows-v1.pck",
+                                                    "size":  307888656,
+                                                    "sha256":  "514b32bbe2b20f15d98736691046e114a5394ead27114e8271e2a354b7d64931"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "nara",
+                      "name":  "Nara\u0027s Pattern Reef",
+                      "version":  1,
+                      "min_hub":  "1.0.16",
+                      "style":  "reef-patterns",
+                      "engine":  "nara",
+                      "blurb":  "Swim with Nara the baby green sea turtle on the Great Barrier Reef. Sort shells by colour and size, finish patterns, count and spell.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-10-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nara-v1/nara-android-v1.pck",
+                                                    "size":  53944248,
+                                                    "sha256":  "9f53686f70a7124d135dc16e477db187e2f08005404b7be69896d0535eea1651"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/nara-v1/nara-windows-v1.pck",
+                                                    "size":  53944248,
+                                                    "sha256":  "9f53686f70a7124d135dc16e477db187e2f08005404b7be69896d0535eea1651"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "kora",
+                      "name":  "Kora\u0027s Sunny Shore",
+                      "version":  1,
+                      "min_hub":  "1.0.16",
+                      "style":  "counting-walk",
+                      "engine":  "kora",
+                      "blurb":  "Walk with Kora the kiwi chick along a sunny New Zealand shore. Count to 20, spell friends\u0027 names, and find what is near and what is far.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-11-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/kora-v1/kora-android-v1.pck",
+                                                    "size":  13915032,
+                                                    "sha256":  "5de578804155b924edc012cb6714f25b3aa56f625fe2424d39a99151638d06d2"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/kora-v1/kora-windows-v1.pck",
+                                                    "size":  13915032,
+                                                    "sha256":  "5de578804155b924edc012cb6714f25b3aa56f625fe2424d39a99151638d06d2"
+                                                }
+                                }
+                  }
+              ],
+    "updated":  "2026-12-11 05:17"
 }
