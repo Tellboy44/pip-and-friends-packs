@@ -275,6 +275,75 @@
                                 }
                   },
                   {
+                      "id":  "busy-buzzy-bee",
+                      "name":  "Busy Buzzy Bee",
+                      "version":  2,
+                      "min_hub":  "1.0.16",
+                      "style":  "busy-buzzy-bee",
+                      "engine":  "busy-buzzy-bee",
+                      "blurb":  "Busy Buzzy Bee flies a sunny path, finds flowers and friends, counts, spells and sings along.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-07-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/busy-buzzy-bee-v2/busy-buzzy-bee-android-v2.pck",
+                                                    "size":  37724180,
+                                                    "sha256":  "84947020bf0944ed3227181a4d373eff79a67ac9346ff785d8a975a3d9064156"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/busy-buzzy-bee-v2/busy-buzzy-bee-windows-v2.pck",
+                                                    "size":  37724180,
+                                                    "sha256":  "84947020bf0944ed3227181a4d373eff79a67ac9346ff785d8a975a3d9064156"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "hilo",
+                      "name":  "Hilo\u0027s Sunny Savanna",
+                      "version":  1,
+                      "min_hub":  "1.0.16",
+                      "style":  "counting-walk",
+                      "engine":  "hilo",
+                      "blurb":  "Walk with Hilo the giraffe calf through the sunny Kenyan savanna and find yellow, green, red, blue and pink, up high and down low.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-08-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/hilo-v1/hilo-android-v1.pck",
+                                                    "size":  24152968,
+                                                    "sha256":  "bdbe6327215dcbe429da63d7b4428111c7c3a74be28a281020c5c0e52a880a29"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/hilo-v1/hilo-windows-v1.pck",
+                                                    "size":  24152968,
+                                                    "sha256":  "bdbe6327215dcbe429da63d7b4428111c7c3a74be28a281020c5c0e52a880a29"
+                                                }
+                                }
+                  },
+                  {
+                      "id":  "willa",
+                      "name":  "Willa\u0027s Splashy Pools",
+                      "version":  1,
+                      "min_hub":  "1.0.16",
+                      "style":  "splashy-pools",
+                      "engine":  "willa",
+                      "blurb":  "Walk with Willa the puffin along a North Atlantic shore, look into splashy rock pools, and count shells and stones.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-09-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willa-v1/willa-android-v1.pck",
+                                                    "size":  10147860,
+                                                    "sha256":  "ec13896f829d9265156e94899eae83b60e14f94691a01af9c74b3e005be6131a"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/willa-v1/willa-windows-v1.pck",
+                                                    "size":  10147860,
+                                                    "sha256":  "ec13896f829d9265156e94899eae83b60e14f94691a01af9c74b3e005be6131a"
+                                                }
+                                }
+                  },
+                  {
                       "id":  "nara",
                       "name":  "Nara\u0027s Pattern Reef",
                       "version":  1,
@@ -319,7 +388,29 @@
                                                     "sha256":  "5de578804155b924edc012cb6714f25b3aa56f625fe2424d39a99151638d06d2"
                                                 }
                                 }
+                  },
+                  {
+                      "id":  "aki",
+                      "name":  "Aki\u0027s Sunny Woodland",
+                      "version":  1,
+                      "min_hub":  "1.0.17",
+                      "style":  "counting-walk",
+                      "engine":  "aki",
+                      "blurb":  "Walk with Aki the sika fawn through a sunny Japanese woodland. Spell friends\u0027 names, count to 20, and find what is under and what is over.",
+                      "scene":  "scenes/main.tscn",
+                      "release_date":  "2027-12-22",
+                      "files":  {
+                                    "android":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/aki-v1/aki-android-v1.pck",
+                                                    "size":  24076772,
+                                                    "sha256":  "c0e5bde9fb039b22a8cba355a9ecb7a9b6490af3319f38309d6ffd1e121fca36"
+                                                },
+                                    "windows":  {
+                                                    "url":  "https://github.com/Tellboy44/pip-and-friends-packs/releases/download/aki-v1/aki-windows-v1.pck",
+                                                    "size":  24076772,
+                                                    "sha256":  "c0e5bde9fb039b22a8cba355a9ecb7a9b6490af3319f38309d6ffd1e121fca36"
+                                                }
+                                }
                   }
-              ],
-    "updated":  "2026-12-11 05:17"
+              ]
 }
